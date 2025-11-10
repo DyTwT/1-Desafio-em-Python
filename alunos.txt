@@ -1,0 +1,8 @@
+andressa;10.0;5.0;4.0;6.33;Aluno(a) em recuperação!
+maria;3.0;4.0;5.0;4.00;Aluno(a) em recuperação!
+augusto;6.0;7.0;8.0;7.00;Aluno(a) provado(a)!
+andressa;5.0;7.0;8.0;6.67;Aluno(a) em recuperação!
+maria;6.0;7.0;8.0;7.00;Aluno(a) provado(a)!
+andressa;6.0;7.0;8.0;7.00;Aluno(a) provado(a)!
+andressa;5.0;6.0;7.0;6.00;Aluno(a) em recuperação!
+ellen;10.0;7.0;4.0;7.00;Aluno(a) aprovado(a)!
