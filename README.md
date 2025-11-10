@@ -30,3 +30,51 @@ def calcular_media(media):
         return "Aluno(a) em recuperação!"
     else:
         return "Aluno(a) reprovado(a)!"
+```
+
+## 💾 Estrutura do Arquivo alunos.txt
+```scss
+Nome;Nota1;Nota2;Nota3;Média;Situação
+Exemplo: João;8.0;7.5;9.0;8.17;Aluno(a) aprovado(a)!
+```
+## ▶️ Como Executar
+
+1. Certifique-se de ter o Python 3 instalado.
+2. Salve o código em um arquivo chamado, por exemplo, sistema_alunos.py.
+3. Execute no terminal:
+```bash
+python sistema_alunos.py
+```
+4. Escolha uma das opções do menu:
+```bash
+1 - Cadastrar novo aluno
+2 - Consultar lista de alunos
+3 - Sair
+```
+
+## 🧩 Exemplo de Uso
+```css
+--- Sistema de Cadastro de Alunos ---
+1 - Cadastrar novo aluno
+2 - Consultar lista de alunos
+3 - Sair
+Escolha uma opção: 1
+
+Informe o nome do aluno: Maria
+Informe a primeira nota: 6
+Informe a segunda nota: 8
+Informe a terceira nota: 7
+Aluno(a) Maria cadastrado(a) com média 7.00 — Aluno(a) aprovado(a)!
+
+--- Sistema de Cadastro de Alunos ---
+1 - Cadastrar novo aluno
+2 - Consultar lista de alunos
+3 - Sair
+```
+
+## ✨ Autora
+
+- 👩‍💻 Andressa de Pinho Barreto
+- 📍 Alagoinhas – BA
+- 🎓 Estudante de Sistemas de Informação e Técnico em Desenvolvimento de Sistemas (SENAI)
+- 🔗 <a href="https://www.linkedin.com/in/andressa-barreto-5755112a6/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
